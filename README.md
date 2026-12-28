@@ -64,3 +64,7 @@ The Z80 source is in [source](source). It compiles with sjasmplus alone.
 - Tested in emulators only, not yet on a real Spectrum.
 - The docking music is *The Blue Danube* by Johann Strauss.
 - Not related to the other ZX Spectrum game called Umbra, by Darkside29Soft.
+
+## Licence
+
+[MIT](LICENSE): use, change and share the game and its source as you like.
