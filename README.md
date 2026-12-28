@@ -1,0 +1,51 @@
+# Umbra
+
+A 3D space flight game for the **ZX Spectrum 128**, in the tradition of the great 8-bit space traders.
+Solid ships, shaded planets, nebulae and round explosions on an unmodified 3.5 MHz machine.
+
+![Title screen](screenshots/title.png)
+
+## Download
+
+**[⬇ Download umbra.tap](https://github.com/slvslvslv/zx-umbra/raw/main/umbra.tap)** (59 KB tape file)
+
+## How to start it
+
+1. Open `umbra.tap` in a ZX Spectrum emulator, for example [Fuse](https://fuse-emulator.sourceforge.net/).
+2. Set the machine to **Spectrum 128** or **+2**. The game does not run on a 48K.
+3. Choose **Tape Loader** in the Spectrum's menu, if the emulator does not start the tape by itself.
+4. Press **Space** on the title screen.
+
+At true tape speed loading takes about six minutes; most emulators can load faster.
+
+## The game
+
+Launch, fight pirates and aliens, and collect the cargo they leave behind. Fly to the station and dock,
+sell your cargo, repair and upgrade your ship. Then pick one of 32 stars on the map and jump.
+The stars marked **DEADLY** are where the aliens wait.
+
+| | |
+|---|---|
+| ![Launch tunnel](screenshots/launch.png) Launch | ![Hyperspace](screenshots/hyperspace.png) Hyperspace |
+| ![Fight with a pirate](screenshots/fight.png) Fight | ![Explosion](screenshots/explosion.png) Pirate down |
+| ![Alien ships](screenshots/aliens.png) Aliens | ![Trader jet in front of a planet](screenshots/trader.png) Trader |
+| ![Police ship beside a planet](screenshots/police.png) Police | ![Pirate beside a planet](screenshots/pirate.png) Pirate |
+| ![Space station](screenshots/station.png) Station | ![Star map](screenshots/star-map.png) Star map |
+
+## Controls
+
+| Action | Keys |
+|---|---|
+| Steer | Q A O P, cursor keys, Kempston joystick or Kempston mouse |
+| Fire, choose in menus | Space, 0 or joystick button |
+| Rocket | M |
+| Boost (not while enemies are near) | B or Enter |
+| Jump to the chosen star | J or H |
+
+## Good to know
+
+- Speed: about 21–23 pictures per second in fights on average, 25–43 in open flight and 50 in hyperspace.
+  With two big ships close by it is slower for a moment.
+- Tested in emulators only, not yet on a real Spectrum.
+- The docking music is *The Blue Danube* by Johann Strauss.
+- Not related to the other ZX Spectrum game called Umbra, by Darkside29Soft.
