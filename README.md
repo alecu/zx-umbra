@@ -51,6 +51,7 @@ The stars marked **DEADLY** are where the aliens wait.
 | Rocket | M |
 | Boost (not while enemies are near) | B or Enter |
 | Jump to the chosen star | J or H |
+| Invert up and down (in flight; press again to switch back) | I |
 
 ## Good to know
 
