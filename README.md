@@ -9,6 +9,16 @@ Solid ships, shaded planets, nebulae and round explosions on an unmodified 3.5 M
 
 **[⬇ Download umbra.tap](https://github.com/slvslvslv/zx-umbra/raw/main/umbra.tap)** (59 KB tape file)
 
+## In motion
+
+Recorded at true speed: the GIFs show every picture for exactly as long as the Spectrum does.
+
+| | |
+|---|---|
+| ![The four ships spinning on the title screen](gifs/ships.gif) The ships | ![The camera banks past a planet to the sun and a trader](gifs/camera.gif) Banking past a planet to the sun |
+| ![A pirate flies over us](gifs/pirate.gif) A pirate passes above us | ![A police ship rolls over](gifs/police.gif) The police ship rolls |
+| ![An alien ship turns in front of a planet](gifs/alien.gif) An alien turns | ![The hyperspace whirl](gifs/hyperspace.gif) Hyperspace, 50 pictures per second |
+
 ## How to start it
 
 1. Open `umbra.tap` in a ZX Spectrum emulator, for example [Fuse](https://fuse-emulator.sourceforge.net/).
