@@ -7,6 +7,9 @@ Z80 assembly for the ZX Spectrum 128, +2, +2A and +3, for the assembler [sjasmpl
 **Everything:** `./build.sh` draws the graphics again, compiles the game and makes the tape `umbra.tap`.
 It also needs Python 3 with numpy.
 
+**+3 disk:** From the repository root, run `python3 source/graphics/disk.py umbra.tap umbra-plus3.dsk`.
+This uses SjASMPlus and the existing tape image. Mount the disk in drive A: of a Spectrum +3 and select **Loader**.
+
 - `*.asm` – the program; `main.asm` includes everything else, `mem.asm` shows the memory map
 - `graphics/` – scripts that draw the graphics straight as Spectrum pixels and colours, the loading
   picture (`loading.scr`, a plain Spectrum screen) and the tape maker

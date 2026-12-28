@@ -9,6 +9,8 @@ Solid ships, shaded planets, nebulae and round explosions on an unmodified 3.5 M
 
 **[⬇ Download umbra.tap](https://github.com/slvslvslv/zx-umbra/raw/main/umbra.tap)** (version 1.1, 59 KB, one tape for all four machines)
 
+**[⬇ Download umbra-plus3.dsk](umbra-plus3.dsk?raw=true)** (version 1.1, disk image for the Spectrum +3)
+
 ## In motion
 
 Recorded at true speed: the GIFs show every picture for exactly as long as the Spectrum does.
@@ -27,6 +29,8 @@ Recorded at true speed: the GIFs show every picture for exactly as long as the S
 4. Press **Space** on the title screen.
 
 At true tape speed loading takes about six minutes; most emulators can load faster.
+
+On a **Spectrum +3**, insert `umbra-plus3.dsk` in drive **A:**, choose **Loader** from the +3 menu, and press **Space** at the title screen.
 
 ## The game
 
