@@ -53,6 +53,10 @@ The stars marked **DEADLY** are where the aliens wait.
 | Jump to the chosen star | J or H |
 | Invert up and down (in flight; press again to switch back) | I |
 
+## Source code
+
+The Z80 source is in [source](source). It compiles with sjasmplus alone.
+
 ## Good to know
 
 - Speed: about 21–23 pictures per second in fights on average, 25–43 in open flight and 50 in hyperspace.
