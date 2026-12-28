@@ -415,10 +415,7 @@ titleScene:
         ld de,PANEL*256+1
         ld bc,#061E
         call putBlock
-        ld hl,tFire
-        ld de,#170B
-        ld c,#45
-        call printAt
+        call titleText
         ld hl,stTitle
         ld (state),hl
         ret

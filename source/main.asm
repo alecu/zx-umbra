@@ -47,8 +47,8 @@ rowno:      DB 0
 colend:     DB 0
 bufno:      DB 0                ; screen being drawn: 0 = bank 7, 1 = bank 5
 dispbit:    DB 0
-scrport:    DB #17
-curbank:    DB #10
+scrport:    DB P_ROM|7
+curbank:    DB P_ROM
 
 pbCol:      DB 0                ; polygon buffer: its place on the screen, part in use
 pbRow:      DB 0

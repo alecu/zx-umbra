@@ -1,6 +1,6 @@
 ; ============================================================================
 ;  Key I: up and down change places while we fly, not in the menus. The game's bank is full,
-;  so this lives in the four gaps of 31 bytes between the entries of the edge loops
+;  so this (and the version number) lives in the four gaps of 31 bytes between the entries of the edge loops
 ; ============================================================================
         ORG EDGEENT+33
 flyInput:
@@ -44,4 +44,15 @@ mNormal:    DB "Y AXIS NORMAL",0
         ORG EDGEENT+225
 invKey:     DB 4
 invY:       DB 0                ; 255 = inverted
+; the last line of the title page
+titleText:
+        ld hl,tFire
+        ld de,#170B
+        ld c,#45
+        call printAt
+        ld hl,tVersion
+        ld de,#171B
+        ld c,#43
+        jp printAt
+tVersion:   DB "V1.1",0
         ASSERT $ <= EDGEENT+256

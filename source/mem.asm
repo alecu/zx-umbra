@@ -5,6 +5,7 @@
 ;  bank 2  #8000 kernel code, hot tables, polygon buffer, stack (never contended)
 ;  #C000   paged: back buffer (5/7), models and flight (0), art (4), game (6), balls (7),
 ;          maps (1/3). Code sits in the even banks: the ULA slows the odd ones down
+;          (on a +2A and +3 it slows banks 4 to 7 down: that costs about the same)
 ; ============================================================================
 
 ; ---- bank 5 behind the screen

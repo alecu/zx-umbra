@@ -177,10 +177,10 @@ nextScreen:
 .go:
         ld a,(dispbit)          ; 0: bank 5 is shown, draw in 7; 8: the other way round
         or a
-        ld bc,#0017
+        ld bc,P_ROM|7
         ld a,#FF
         jr z,.s
-        ld bc,#011D
+        ld bc,#100+(P_ROM|8|5)
         ld a,#7F
 .s:     ld (sprBase),a
         ld a,c

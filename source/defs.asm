@@ -58,12 +58,13 @@ O_SIZE      EQU 64
 NOBJ        EQU 8
 
 ; paging values (ROM 1 kept in the low slot); the display bit is added at run time
-P_ROM       EQU #10
+; (bit 6 means nothing to the port, but it puts A14 high: a +2A or +3 would otherwise take it for port #1FFD)
+P_ROM       EQU #50
 
 ; interrupt-safe paging: the ISR restores (curbank) on exit
     MACRO PAGEIN
         ld (curbank),a
-        out (#FD),a             ; A15..A8 = A < #80, so this is port #7FFD
+        out (#FD),a             ; A15..A8 = A = 01xxxxxx, so this is port #7FFD
     ENDM
 
 ; page bank n, keeping the current display bit (clobbers A)

@@ -1,6 +1,6 @@
 # Umbra – source code
 
-Z80 assembly for the ZX Spectrum 128, for the assembler [sjasmplus](https://github.com/z00m128/sjasmplus).
+Z80 assembly for the ZX Spectrum 128, +2, +2A and +3, for the assembler [sjasmplus](https://github.com/z00m128/sjasmplus).
 
 **Only the program:** `sjasmplus main.asm` makes `umbra.sna`, a 128K snapshot that starts in an emulator.
 
